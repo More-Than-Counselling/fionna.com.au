@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fionna.com.au/sitemap.xml
